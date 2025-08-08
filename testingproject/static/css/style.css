@@ -1,0 +1,13 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: aqua;
+}
+h1{
+    background-color: red;
+    color: blue;
+    font-size: 70px;
+}
+h2{
+    color: red;
+}
